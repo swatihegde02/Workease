@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+Scripts/
+Lib/
+Include/
+pyvenv.cfg
+
+# Executables created by venv
+python.exe
+pythonw.exe
+pip.exe
+pip3.exe
+pip3.12.exe
+flask.exe
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code workspace
+.vscode/
+
+# Logs
+*.log
+
+# Database (optional if local only)
+*.db
+*.sqlite
+*.sqlite3
+
+# Microsoft PowerShell activation scripts
+activate
+activate.bat
+Activate.ps1
+deactivate.bat
